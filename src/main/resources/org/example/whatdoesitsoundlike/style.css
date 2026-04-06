@@ -1,0 +1,43 @@
+.root {
+    -fx-bg-color: #121212;
+    -fx-accent-color: #00e5ff;
+    -fx-text-color: #e0e0e0;
+}
+
+.main-pane {
+    -fx-background-color: -fx-bg-color;
+}
+
+.title-label {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -fx-accent-color;
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.status-label {
+    -fx-font-size: 14px;
+    -fx-text-fill: derive(-fx-text-color, -30%);
+}
+
+.control-label {
+    -fx-font-size: 12px;
+    -fx-text-fill: -fx-text-color;
+}
+
+.data-label {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #ff4081;
+}
+
+.combo-box {
+    -fx-background-color: #1e1e1e;
+    -fx-text-fill: white;
+    -fx-border-color: #333333;
+    -fx-border-radius: 4px;
+    -fx-background-radius: 4px;
+}
+.combo-box .list-cell {
+    -fx-text-fill: white;
+}
