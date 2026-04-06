@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.canvas.Canvas?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.control.Separator?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml" 
+            fx:controller="org.example.whatdoesitsoundlike.ConductorController" 
+            styleClass="main-pane">
+    <top>
+        <VBox alignment="CENTER" spacing="10">
+            <padding>
+                <Insets top="20" bottom="10"/>
+            </padding>
+            <Label text="ORCHESTRAL MULTI-AGENT CONDUCTOR" styleClass="title-label"/>
+            <Label fx:id="statusLabel" text="Status: Ready" styleClass="status-label"/>
+        </VBox>
+    </top>
+    
+    <center>
+        <VBox alignment="CENTER" spacing="20">
+            <Canvas fx:id="visualizerCanvas" width="600" height="200" styleClass="visualizer-canvas"/>
+            
+            <Separator prefWidth="600" />
+            <Label text="Agent Mappings" styleClass="control-label"/>
+
+            <!-- Agent 1 -->
+            <HBox alignment="CENTER" spacing="15">
+                <Label text="Agent 1 (Lead)" styleClass="agent-label"/>
+                <ComboBox fx:id="agent1Source" prefWidth="150" promptText="Data Source"/>
+                <ComboBox fx:id="agent1Patch" prefWidth="150" promptText="Instrument"/>
+            </HBox>
+
+            <!-- Agent 2 -->
+            <HBox alignment="CENTER" spacing="15">
+                <Label text="Agent 2 (Harmony)" styleClass="agent-label"/>
+                <ComboBox fx:id="agent2Source" prefWidth="150" promptText="Data Source"/>
+                <ComboBox fx:id="agent2Patch" prefWidth="150" promptText="Instrument"/>
+            </HBox>
+
+            <!-- Agent 3 -->
+            <HBox alignment="CENTER" spacing="15">
+                <Label text="Agent 3 (Bass)" styleClass="agent-label"/>
+                <ComboBox fx:id="agent3Source" prefWidth="150" promptText="Data Source"/>
+                <ComboBox fx:id="agent3Patch" prefWidth="150" promptText="Instrument"/>
+            </HBox>
+        </VBox>
+    </center>
+    
+    <bottom>
+        <HBox alignment="CENTER" spacing="20">
+            <padding>
+                <Insets top="20" bottom="30" left="20" right="20"/>
+            </padding>
+            
+            <VBox alignment="CENTER_LEFT" spacing="5">
+                <Label text="Global Scale" styleClass="control-label"/>
+                <ComboBox fx:id="scaleComboBox" prefWidth="150"/>
+            </VBox>
+
+            <VBox alignment="CENTER_LEFT" spacing="5">
+                <Label text="Global BPM" styleClass="control-label"/>
+                <ComboBox fx:id="bpmComboBox" prefWidth="150"/>
+            </VBox>
+        </HBox>
+    </bottom>
+</BorderPane>
